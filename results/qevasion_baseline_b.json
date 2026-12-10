@@ -1,0 +1,98 @@
+{
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "onnx_sha256": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+  "tokenizer_sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+  "device": [
+    "CPUExecutionProvider"
+  ],
+  "platform": "Windows-11-10.0.26200-SP0",
+  "onnxruntime_version": "1.32.0",
+  "inputs": {
+    "train": {
+      "file": "train-00000-of-00001.parquet",
+      "sha256": "eca7855ada118a526cc0361d745b0a55534ca35b8b604d2f9cec4257c5f9fcb3"
+    },
+    "test": {
+      "file": "test-00000-of-00001.parquet",
+      "sha256": "d1de67bd7b7ea68b7f49fcd1f468fd434bc2de3d84146c9217d36713c0546298"
+    }
+  },
+  "labels": [
+    "Clear Reply",
+    "Ambivalent",
+    "Clear Non-Reply"
+  ],
+  "split": "official",
+  "seed": 42,
+  "max_length": 256,
+  "batch_size": 16,
+  "threads": 4,
+  "feature_dim": 768,
+  "embedding_seconds": 51.0061691999872,
+  "fit_seconds": 0.8403572999959579,
+  "truncation": {
+    "train": {
+      "question": {
+        "over_max_length": 0,
+        "rows": 3448,
+        "max_wordpieces": 100
+      },
+      "interview_answer": {
+        "over_max_length": 1774,
+        "rows": 3448,
+        "max_wordpieces": 2565
+      }
+    },
+    "test": {
+      "question": {
+        "over_max_length": 0,
+        "rows": 308,
+        "max_wordpieces": 85
+      },
+      "interview_answer": {
+        "over_max_length": 193,
+        "rows": 308,
+        "max_wordpieces": 1673
+      }
+    }
+  },
+  "accuracy": 0.6428571428571429,
+  "macro_f1": 0.41820609282757304,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.36538461538461536,
+      "recall": 0.24050632911392406,
+      "f1-score": 0.2900763358778626,
+      "support": 79.0
+    },
+    "Ambivalent": {
+      "precision": 0.7125506072874493,
+      "recall": 0.8543689320388349,
+      "f1-score": 0.7770419426048565,
+      "support": 206.0
+    },
+    "Clear Non-Reply": {
+      "precision": 0.3333333333333333,
+      "recall": 0.13043478260869565,
+      "f1-score": 0.1875,
+      "support": 23.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      19,
+      58,
+      2
+    ],
+    [
+      26,
+      176,
+      4
+    ],
+    [
+      7,
+      13,
+      3
+    ]
+  ]
+}

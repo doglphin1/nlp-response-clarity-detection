@@ -1,0 +1,216 @@
+{
+  "baseline_A": "TF-IDF unigram+bigram (predictions available per row)",
+  "length_threshold_words": 291.5,
+  "groups": {
+    "shorter_answers": {
+      "rows": 154,
+      "class_counts": {
+        "Clear Reply": 44,
+        "Ambivalent": 89,
+        "Clear Non-Reply": 21
+      },
+      "A": {
+        "accuracy": 0.6103896103896104,
+        "macro_f1": 0.3711937394801845
+      },
+      "B": {
+        "accuracy": 0.551948051948052,
+        "macro_f1": 0.39761357416529836
+      }
+    },
+    "longer_answers": {
+      "rows": 154,
+      "class_counts": {
+        "Clear Reply": 35,
+        "Ambivalent": 117,
+        "Clear Non-Reply": 2
+      },
+      "A": {
+        "accuracy": 0.7597402597402597,
+        "macro_f1": 0.2878228782287823
+      },
+      "B": {
+        "accuracy": 0.7337662337662337,
+        "macro_f1": 0.3752380952380952
+      }
+    },
+    "seen_interview_urls": {
+      "rows": 118,
+      "class_counts": {
+        "Clear Reply": 28,
+        "Ambivalent": 81,
+        "Clear Non-Reply": 9
+      },
+      "A": {
+        "accuracy": 0.711864406779661,
+        "macro_f1": 0.4391369632473723
+      },
+      "B": {
+        "accuracy": 0.6186440677966102,
+        "macro_f1": 0.3790789248416367
+      }
+    },
+    "unseen_interview_urls": {
+      "rows": 190,
+      "class_counts": {
+        "Clear Reply": 51,
+        "Ambivalent": 125,
+        "Clear Non-Reply": 14
+      },
+      "A": {
+        "accuracy": 0.6684210526315789,
+        "macro_f1": 0.3021728539413427
+      },
+      "B": {
+        "accuracy": 0.6578947368421053,
+        "macro_f1": 0.42793799178841957
+      }
+    }
+  },
+  "baseline_a_top_positive_features": {
+    "Ambivalent": [
+      {
+        "token": "and",
+        "coefficient": 0.7045944062544128
+      },
+      {
+        "token": "called",
+        "coefficient": 0.6776102988515813
+      },
+      {
+        "token": "believe",
+        "coefficient": 0.6755031301320578
+      },
+      {
+        "token": "qaseparator well",
+        "coefficient": 0.6584734861009613
+      },
+      {
+        "token": "of all",
+        "coefficient": 0.6154756171572945
+      },
+      {
+        "token": "yes please",
+        "coefficient": 0.6114748359711785
+      },
+      {
+        "token": "political",
+        "coefficient": 0.603782933163721
+      },
+      {
+        "token": "call",
+        "coefficient": 0.5877873731953841
+      }
+    ],
+    "Clear Non-Reply": [
+      {
+        "token": "don know",
+        "coefficient": 1.7680978675801189
+      },
+      {
+        "token": "qaseparator don",
+        "coefficient": 1.4575837916724943
+      },
+      {
+        "token": "don",
+        "coefficient": 1.2189870805941172
+      },
+      {
+        "token": "question",
+        "coefficient": 1.0608461854152873
+      },
+      {
+        "token": "you",
+        "coefficient": 0.9536415734505436
+      },
+      {
+        "token": "qaseparator",
+        "coefficient": 0.831033689667523
+      },
+      {
+        "token": "to comment",
+        "coefficient": 0.822955082611
+      },
+      {
+        "token": "know",
+        "coefficient": 0.769331518753054
+      }
+    ],
+    "Clear Reply": [
+      {
+        "token": "qaseparator no",
+        "coefficient": 2.55317197655803
+      },
+      {
+        "token": "yes",
+        "coefficient": 2.5258919499192793
+      },
+      {
+        "token": "qaseparator yes",
+        "coefficient": 1.54661152988845
+      },
+      {
+        "token": "no",
+        "coefficient": 1.4386120045716586
+      },
+      {
+        "token": "qaseparator sure",
+        "coefficient": 1.1412845829735603
+      },
+      {
+        "token": "no not",
+        "coefficient": 1.0019549442072013
+      },
+      {
+        "token": "follow up",
+        "coefficient": 0.6408914911069512
+      },
+      {
+        "token": "not at",
+        "coefficient": 0.6275673988681433
+      }
+    ]
+  },
+  "qualitative_cases": [
+    {
+      "test_row": 184,
+      "gold": "Clear Reply",
+      "A": "Ambivalent",
+      "B": "Clear Reply",
+      "answer_words": 3,
+      "seen_url": false
+    },
+    {
+      "test_row": 258,
+      "gold": "Clear Non-Reply",
+      "A": "Ambivalent",
+      "B": "Clear Non-Reply",
+      "answer_words": 164,
+      "seen_url": false
+    },
+    {
+      "test_row": 212,
+      "gold": "Ambivalent",
+      "A": "Ambivalent",
+      "B": "Clear Non-Reply",
+      "answer_words": 6,
+      "seen_url": true
+    },
+    {
+      "test_row": 307,
+      "gold": "Clear Reply",
+      "A": "Ambivalent",
+      "B": "Ambivalent",
+      "answer_words": 8,
+      "seen_url": false
+    },
+    {
+      "test_row": 72,
+      "gold": "Clear Non-Reply",
+      "A": "Ambivalent",
+      "B": "Clear Reply",
+      "answer_words": 4,
+      "seen_url": false
+    }
+  ]
+}

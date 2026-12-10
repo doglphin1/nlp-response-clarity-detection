@@ -53,3 +53,4 @@ QEvasion 的 A 主配置用单词＋相邻双词，仅单词对照为 38.93%。1
 - [GLUE QNLI 文件](https://huggingface.co/datasets/nyu-mll/glue/tree/main/qnli)
 - [all-MiniLM-L6-v2 模型卡](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
 - [AncSetFit，EMNLP 2023](https://aclanthology.org/2023.emnlp-main.692/)。本项目的 B 借鉴句向量与轻量分类头的两阶段思路，编码器保持冻结。
+

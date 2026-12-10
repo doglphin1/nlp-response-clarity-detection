@@ -1,0 +1,72 @@
+{
+  "dataset": "ailsntua/QEvasion",
+  "train": {
+    "rows": 3448,
+    "clarity_labels": {
+      "Clear Reply": 1052,
+      "Ambivalent": 2040,
+      "Clear Non-Reply": 356
+    },
+    "evasion_labels": {
+      "Explicit": 1052,
+      "General": 386,
+      "Partial/half-answer": 79,
+      "Dodging": 706,
+      "Implicit": 488,
+      "Deflection": 381,
+      "Declining to answer": 145,
+      "Claims ignorance": 119,
+      "Clarification": 92
+    },
+    "missing_or_blank": {
+      "question": 0,
+      "interview_answer": 0,
+      "clarity_label": 0,
+      "evasion_label": 0,
+      "url": 0,
+      "title": 0,
+      "date": 0
+    },
+    "duplicate_pair_extra_rows": 76,
+    "distinct_interview_urls": 287,
+    "distinct_title_date_keys": 257
+  },
+  "test": {
+    "rows": 308,
+    "clarity_labels": {
+      "Ambivalent": 206,
+      "Clear Reply": 79,
+      "Clear Non-Reply": 23
+    },
+    "evasion_labels": {},
+    "missing_or_blank": {
+      "question": 0,
+      "interview_answer": 0,
+      "clarity_label": 0,
+      "evasion_label": 308,
+      "url": 0,
+      "title": 308,
+      "date": 308
+    },
+    "duplicate_pair_extra_rows": 0,
+    "distinct_interview_urls": 56,
+    "distinct_title_date_keys": 0
+  },
+  "cross_split": {
+    "normalized_pairs": {
+      "shared_keys": 0,
+      "train_rows": 0,
+      "test_rows": 0
+    },
+    "interview_urls": {
+      "shared_keys": 39,
+      "train_rows": 590,
+      "test_rows": 118
+    },
+    "title_date": {
+      "shared_keys": 0,
+      "train_rows": 0,
+      "test_rows": 0
+    }
+  }
+}
